@@ -1,0 +1,9 @@
+Account: 123456789012
+Opening balance: 1,000.00
+01/03/2024 | Salary March | +50,000.00 | 51,000.00
+02/03/2024 | Rent transfer to 998877665544
+   April advance | -15,000.00 | 36,000.00
+04/03/2024 | Grocery store | -1,250.50 | 34,749.50
+05/03/2024 | ATM withdrawal | -2,000.00 | 32,000.00
+*** page 1 of 1 ***
+06/03/2024 | Refund | +300.00 | 32,300.00
