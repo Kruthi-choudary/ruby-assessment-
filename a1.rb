@@ -14,3 +14,40 @@ puts "5" * 3
 =555 as its repeating a string
 puts [5, 6] * "-"
 =5-6
+
+B BIT
+
+config = { env: "dev", tags: ["a"] }.freeze
+copy = config.dup
+copy[:env] = "test"
+copy[:tags] << "b"
+puts config[:env]
+puts config[:tags].inspect
+puts config.frozen?
+puts copy.frozen?
+
+
+puts config[:env]= dev cz its forzen up
+puts config[:tags].inspect =[a] coz its frozen
+puts config.frozen? =true its forzen
+puts copy.frozen?= false its not frozen as we didnt say it expicilty
+
+
+C BIT
+
+values = [nil, false, 0, ""]
+puts values.compact.inspect
+puts values.select(&:itself).inspect
+
+port = 0 || 8080
+puts port
+name = ""
+puts name ? "has name" : "no name"
+puts nil.to_a.inspect
+
+
+puts values.compact.inspect =[false,0,""] as compact removes nil
+puts values.select(&:itself).inspect =[0] as select picks up only truth values ie false and nil are ignored
+puts port ignores 8080 coz if first statement is true next is ignored
+puts name ? "has name" : "no name" =has name 
+puts nil.to_a.inspect= nill
